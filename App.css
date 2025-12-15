@@ -1,0 +1,55 @@
+.login-container {
+  width: 300px;
+  margin: 100px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.logo {
+  height: 60px;
+  margin: auto;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  background: #f5f5f5;
+}
+
+.home-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  padding: 20px;
+}
+
+.card {
+  padding: 40px;
+  background: #eaeaea;
+  text-align: center;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+.active {
+  background: #d0ebff;
+}
+
+.chat-box {
+  height: 300px;
+  overflow-y: auto;
+  border: 1px solid #ccc;
+  padding: 10px;
+}
+
+.user {
+  text-align: right;
+  margin: 5px;
+}
+
+.ai {
+  text-align: left;
+  margin: 5px;
+}

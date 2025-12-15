@@ -1,0 +1,54 @@
+/* Center whole page */
+.login-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background: #f4f6f8;
+  gap: 12px;
+}
+
+/* Logo */
+.logo {
+  width: 120px;
+  margin-bottom: 20px;
+}
+
+/* Inputs */
+.login-container input {
+  width: 280px;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+/* Main Login Button */
+.login-container button {
+  width: 280px;
+  padding: 10px;
+  border: none;
+  background-color: #2563eb;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.login-container button:hover {
+  background-color: #1e40af;
+}
+
+/* Secondary Buttons */
+.secondary {
+  background-color: #e5e7eb !important;
+  color: #111827 !important;
+}
+
+/* Forgot password */
+.link {
+  color: #2563eb;
+  cursor: pointer;
+  font-size: 14px;
+}
